@@ -15,6 +15,6 @@
 - Drill notes in labs/workloads/NOTES.md
 
 ## Exit check
-- [ ] Perform a rolling update and rollback from memory — [Docs](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+- [x] Perform a rolling update and rollback from memory — [Docs](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 > Mark topics `[x]` as you finish them and commit this page to track progress.
