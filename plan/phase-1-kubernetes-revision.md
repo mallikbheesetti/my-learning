@@ -15,14 +15,14 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 <!-- PROGRESS:START -->
 ## Progress
 
-**Kubernetes Revision & Re-Fluency** — **4 / 30** tasks complete (**13%**)
+**Kubernetes Revision & Re-Fluency** — **6 / 30** tasks complete (**20%**)
 
-🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥
+🟩🟩🟥🟥🟥🟥🟥🟥🟥🟥
 
 | Week / Module | Tasks | Progress |
 | --- | --- | --- |
 | Week 1 — Environment + Fundamentals Refresh | 4 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 67% |
-| Week 2 — Workloads & Controllers | 0 / 6 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
+| Week 2 — Workloads & Controllers | 2 / 6 | 🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥 33% |
 | Week 3 — Networking, Services & Config | 0 / 6 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | Week 4 — Scheduling, Storage & Troubleshooting | 0 / 6 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | Week 5 — Internals, Backup & Cold Mock CKA | 0 / 6 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
