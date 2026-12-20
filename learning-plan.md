@@ -9,13 +9,13 @@ to log onboarding; Dynatrace Managed cluster management ~2 years ago).
 <!-- PROGRESS:START -->
 ## Progress
 
-**Overall** — **17 / 316** tasks complete (**5%**)
+**Overall** — **21 / 316** tasks complete (**7%**)
 
-🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
+🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥
 
 | Phase | Timeline | Tasks | Progress |
 | --- | --- | --- | --- |
-| 1 — Kubernetes Revision & Re-Fluency | Weeks 1–5 | 17 / 30 | 🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥 57% |
+| 1 — Kubernetes Revision & Re-Fluency | Weeks 1–5 | 21 / 30 | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 70% |
 | 2 — Kubernetes Depth & Application Delivery | Weeks 6–14 | 0 / 44 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | 3 — GitOps & CI/CD Depth | Weeks 15–22 | 0 / 36 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | 4 — Infrastructure as Code | Weeks 23–32 | 0 / 41 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
