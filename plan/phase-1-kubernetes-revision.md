@@ -15,16 +15,16 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 <!-- PROGRESS:START -->
 ## Progress
 
-**Kubernetes Revision & Re-Fluency** — **25 / 30** tasks complete (**83%**)
+**Kubernetes Revision & Re-Fluency** — **26 / 30** tasks complete (**87%**)
 
-🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥
 
 | Week / Module | Tasks | Progress |
 | --- | --- | --- |
 | Week 1 — Environment + Fundamentals Refresh | 5 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥 83% |
 | Week 2 — Workloads & Controllers | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 3 — Networking, Services & Config | 5 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥 83% |
-| Week 4 — Scheduling, Storage & Troubleshooting | 5 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥 83% |
+| Week 4 — Scheduling, Storage & Troubleshooting | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 5 — Internals, Backup & Cold Mock CKA | 4 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 67% |
 
 _Auto-generated from the linked week pages. Updated by [`scripts/update_progress.py`](../scripts/update_progress.py)._
