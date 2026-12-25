@@ -15,6 +15,6 @@
 - labs/troubleshooting/RUNBOOK.md (5 broken deployments fixed)
 
 ## Exit check
-- [ ] Break a deployment 5 ways and fix each — [Docs](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+- [x] Break a deployment 5 ways and fix each — [Docs](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 > Mark topics `[x]` as you finish them and commit this page to track progress.
