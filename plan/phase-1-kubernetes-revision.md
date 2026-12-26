@@ -15,7 +15,7 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 <!-- PROGRESS:START -->
 ## Progress
 
-**Kubernetes Revision & Re-Fluency** — **27 / 30** tasks complete (**90%**)
+**Kubernetes Revision & Re-Fluency** — **28 / 30** tasks complete (**93%**)
 
 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥
 
@@ -23,7 +23,7 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 | --- | --- | --- |
 | Week 1 — Environment + Fundamentals Refresh | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 2 — Workloads & Controllers | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
-| Week 3 — Networking, Services & Config | 5 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥 83% |
+| Week 3 — Networking, Services & Config | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 4 — Scheduling, Storage & Troubleshooting | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 5 — Internals, Backup & Cold Mock CKA | 4 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 67% |
 
