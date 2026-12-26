@@ -17,7 +17,7 @@ used before and needs revision + tests to prove retention.
 <!-- PROGRESS:START -->
 ## Progress
 
-**Infrastructure as Code** — **0 / 41** tasks complete (**0%**)
+**Infrastructure as Code** — **0 / 49** tasks complete (**0%**)
 
 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
 
@@ -30,8 +30,8 @@ used before and needs revision + tests to prove retention.
 | Week 27 — Testing & CI for IaC | 0 / 4 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | Week 28 — Advanced Ecosystem | 0 / 4 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | Week 29 — Terraform + EKS (Real Cluster) | 0 / 5 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
-| Week 30 — Ansible Revision I | 0 / 4 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
-| Week 31 — Ansible Revision II + Testing | 0 / 4 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
+| Week 30 — Ansible Revision I + AAP/Tower Foundations | 0 / 8 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
+| Week 31 — Ansible Revision II + AAP/Tower Operations | 0 / 8 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | Week 32 — Project Integration & Exit | 0 / 3 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 
 _Auto-generated from the linked week pages. Updated by [`scripts/update_progress.py`](../scripts/update_progress.py)._
@@ -45,8 +45,8 @@ _Auto-generated from the linked week pages. Updated by [`scripts/update_progress
 - [Week 27 — Testing & CI for IaC](weeks/phase-4-week-27.md)
 - [Week 28 — Advanced Ecosystem](weeks/phase-4-week-28.md)
 - [Week 29 — Terraform + EKS (Real Cluster)](weeks/phase-4-week-29.md)
-- [Week 30 — Ansible Revision I](weeks/phase-4-week-30.md)
-- [Week 31 — Ansible Revision II + Testing](weeks/phase-4-week-31.md)
+- [Week 30 — Ansible Revision I + AAP/Tower Foundations](weeks/phase-4-week-30.md)
+- [Week 31 — Ansible Revision II + AAP/Tower Operations](weeks/phase-4-week-31.md)
 - [Week 32 — Project Integration & Exit](weeks/phase-4-week-32.md)
 
 ---
