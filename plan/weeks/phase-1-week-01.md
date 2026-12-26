@@ -15,6 +15,6 @@
 - projects/k8s-bootstrap/kind-config.yaml committed
 
 ## Exit check
-- [ ] Local multi-node cluster is up and you can deploy a Pod
+- [x] Local multi-node cluster is up and you can deploy a Pod
 
 > Mark topics `[x]` as you finish them and commit this page to track progress.
