@@ -15,6 +15,6 @@
 - labs/networking/ manifests
 
 ## Exit check
-- [ ] Expose an app via Service + Ingress and inject config — [Docs](https://kubernetes.io/docs/concepts/services-networking/service/)
+- [x] Expose an app via Service + Ingress and inject config — [Docs](https://kubernetes.io/docs/concepts/services-networking/service/)
 
 > Mark topics `[x]` as you finish them and commit this page to track progress.
