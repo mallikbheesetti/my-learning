@@ -15,9 +15,9 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 <!-- PROGRESS:START -->
 ## Progress
 
-**Kubernetes Revision & Re-Fluency** — **28 / 30** tasks complete (**93%**)
+**Kubernetes Revision & Re-Fluency** — **30 / 30** tasks complete (**100%**)
 
-🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥
+🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
 
 | Week / Module | Tasks | Progress |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 | Week 2 — Workloads & Controllers | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 3 — Networking, Services & Config | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 | Week 4 — Scheduling, Storage & Troubleshooting | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
-| Week 5 — Internals, Backup & Cold Mock CKA | 4 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 67% |
+| Week 5 — Internals, Backup & Cold Mock CKA | 6 / 6 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
 
 _Auto-generated from the linked week pages. Updated by [`scripts/update_progress.py`](../scripts/update_progress.py)._
 <!-- PROGRESS:END -->
