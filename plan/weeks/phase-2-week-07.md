@@ -1,8 +1,8 @@
-# Phase 2 · Week 7 — Networking Deep Dive II
+# Phase 2 · Week 7 — Networking Deep Dive II + Service Mesh
 
 [← Back to Phase 2](../phase-2-kubernetes-depth.md) | [Weeks index](00-index.md) | [Overview](../00-overview.md)
 
-**Goal:** Master Ingress/Gateway, advanced policies and service discovery.
+**Goal:** Master Ingress/Gateway, advanced policies, service discovery and service mesh (Istio, Consul, Cilium).
 
 ## Topics
 - [ ] Ingress controllers vs Gateway API (concepts) — [Pluralsight · Managing Ingress Traffic Patterns for Kubernetes Services](https://www.pluralsight.com/courses/managing-ingress-traffic-patterns-kubernetes-services) — [Pluralsight Lab · Expose an App with Services and Ingress](https://www.pluralsight.com/labs/aws/exposing-a-kubernetes-application-with-services-and-ingress) — [KodeKloud · Kubernetes Networking Deep Dive](https://kodekloud.com/courses/kubernetes-networking) — [Video](https://www.youtube.com/watch?v=xaZ87iSvMAI) — [Video 2](https://www.youtube.com/watch?v=GhIrz-V9X6k) — [Docs](https://gateway-api.sigs.k8s.io/)
@@ -10,11 +10,19 @@
 - [ ] Service discovery patterns; headless services for StatefulSets — [Pluralsight · Monitoring Key Systems with Prometheus Exporters](https://www.pluralsight.com/courses/monitoring-key-systems-prometheus-exporters) — [Pluralsight Lab · Linux Metrics with Prometheus](https://www.pluralsight.com/labs/aws/collecting-linux-server-metrics-with-prometheus) — [KodeKloud · Kubernetes Networking Deep Dive](https://kodekloud.com/courses/kubernetes-networking) — [Video](https://www.youtube.com/watch?v=NOjCunqu3VA) — [Video 2](https://www.youtube.com/watch?v=Vrxr-7rjkvM) — [Docs](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)
 - [ ] Troubleshoot DNS and connectivity failures — [Pluralsight · Hands-On Kubernetes Troubleshooting](https://www.pluralsight.com/courses/hands-on-kubernetes-troubleshooting) — [Pluralsight Lab · Repairing Failed Pods](https://www.pluralsight.com/labs/aws/repairing-failed-pods-in-kubernetes) — [KodeKloud · K8s Troubleshooting for App Developers](https://kodekloud.com/courses/kubernetes-troubleshooting-for-application-developers) — [Video](https://www.youtube.com/watch?v=920BZXvQpVs) — [Docs](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/)
 - [ ] **[OpenShift]** Routes & the default IngressController (`oc expose`, `oc create route`) — [Pluralsight · Implementing Networking in OpenShift](https://www.pluralsight.com/courses/openshift-implementing-networking) — [Pluralsight Lab · Multi-Container Apps in OpenShift](https://www.pluralsight.com/labs/aws/setting-up-multi-container-applications-in-openshift) — [KodeKloud · OpenShift 4](https://kodekloud.com/courses/openshift-4) — [Video](https://www.youtube.com/watch?v=Vo8XmDNCZKE) — [Video 2](https://www.youtube.com/watch?v=HGTCGA0cpUg) — [Docs](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/networking_overview)
+- [ ] Service mesh fundamentals: sidecar vs sidecarless (ambient), mTLS, L7 traffic control, observability — [KodeKloud · Istio Certified Associate (ICA)](https://kodekloud.com/courses/istio-certified-associate) — [KodeKloud · Istio Service Mesh](https://kodekloud.com/courses/istio-service-mesh) — [Docs](https://istio.io/latest/docs/)
+- [ ] Istio architecture and install (`istioctl`/Helm), sidecar injection, Gateway/VirtualService/DestinationRule — [KodeKloud · Istio Certified Associate (ICA)](https://kodekloud.com/courses/istio-certified-associate) — [KodeKloud · Istio Service Mesh](https://kodekloud.com/courses/istio-service-mesh) — [Docs](https://istio.io/latest/docs/)
+- [ ] Istio traffic management and security: weighted canary, retries/circuit breaking, PeerAuthentication mTLS, AuthorizationPolicy — [KodeKloud · Istio Service Mesh](https://kodekloud.com/courses/istio-service-mesh) — [KodeKloud · Istio Certified Associate (ICA)](https://kodekloud.com/courses/istio-certified-associate) — [Docs](https://istio.io/latest/docs/)
+- [ ] Consul on Kubernetes: server/agent architecture, service registration & DNS discovery, health checks, transparent proxy — [KodeKloud · HashiCorp Certified: Consul Associate](https://kodekloud.com/courses/hashicorp-certified-consul-associate-certification) — [Tutorial](https://developer.hashicorp.com/consul/tutorials/get-started-kubernetes/kubernetes-gs-deploy) — [Docs](https://developer.hashicorp.com/consul/docs)
+- [ ] Consul service mesh: service intentions (L4/L7), mTLS, API/mesh gateways, cluster peering — [KodeKloud · HashiCorp Certified: Consul Associate](https://kodekloud.com/courses/hashicorp-certified-consul-associate-certification) — [Docs](https://developer.hashicorp.com/consul/docs)
+- [ ] Cilium Service Mesh: sidecarless L7 traffic management (Envoy), Gateway API, SPIFFE mTLS, integration with Istio — [KodeKloud · Cilium Certified Associate (CCA)](https://kodekloud.com/courses/cilium-certified-associate-cca) — [Docs](https://docs.cilium.io/en/stable/network/servicemesh/)
+- [ ] Compare Istio vs Consul vs Cilium Service Mesh: sidecar vs ambient/eBPF, VM/multi-cluster support, ops cost — [KodeKloud · Cilium Certified Associate (CCA)](https://kodekloud.com/courses/cilium-certified-associate-cca) — [Docs](https://docs.cilium.io/en/stable/network/servicemesh/)
 
 ## Deliverable
-- labs/networking/ advanced manifests + NOTES.md
+- labs/networking/ advanced manifests + NOTES.md + service-mesh/ (Istio, Consul, Cilium)
 
 ## Exit check
 - [ ] Diagnose and fix an injected DNS/connectivity failure — [Docs](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/)
+- [ ] Enforce mTLS and run a weighted canary between API and worker with Istio — [Docs](https://istio.io/latest/docs/)
 
 > Mark topics `[x]` as you finish them and commit this page to track progress.

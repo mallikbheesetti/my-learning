@@ -51,6 +51,9 @@ Learning paths: Kubestronaut (9 courses), Golden Kubestronaut (19 courses).
 ## 5. Networking / Service Mesh / Gateways
 
 - Istio Service Mesh — `istio-service-mesh`
+- Prep Course - Istio Certified Associate (ICA) — `istio-certified-associate`
+- HashiCorp Certified: Consul Associate — `hashicorp-certified-consul-associate-certification`
+- Prep Course - Cilium Certified Associate (CCA) — `cilium-certified-associate-cca`
 - Gateway API with NGINX Fabric Gateway
 - Learn By Doing: kgateway
 

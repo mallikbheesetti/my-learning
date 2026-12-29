@@ -200,8 +200,20 @@
     "u": "https://docs.tigera.io/calico/latest"
   },
   {
+    "m": "cilium service mesh",
+    "u": "https://docs.cilium.io/en/stable/network/servicemesh/"
+  },
+  {
     "m": "cilium",
     "u": "https://docs.cilium.io/en/stable/"
+  },
+  {
+    "m": "consul",
+    "u": "https://developer.hashicorp.com/consul/docs"
+  },
+  {
+    "m": "service mesh|sidecarless|ambient mesh",
+    "u": "https://istio.io/latest/docs/"
   },
   {
     "m": "install kubectl|shell completion|aliases",

@@ -11,8 +11,8 @@ One page per week. Tick topics `[x]` and commit to track progress.
 - [Week 5 — Internals, Backup & Cold Mock CKA](phase-1-week-05.md)
 
 ## Phase 2 — Kubernetes Depth & Delivery
-- [Week 6 — Networking Deep Dive I](phase-2-week-06.md)
-- [Week 7 — Networking Deep Dive II](phase-2-week-07.md)
+- [Week 6 — Networking Deep Dive I + Cilium eBPF](phase-2-week-06.md)
+- [Week 7 — Networking Deep Dive II + Service Mesh](phase-2-week-07.md)
 - [Week 8 — Helm I](phase-2-week-08.md)
 - [Week 9 — Helm II](phase-2-week-09.md)
 - [Week 10 — Kustomize](phase-2-week-10.md)

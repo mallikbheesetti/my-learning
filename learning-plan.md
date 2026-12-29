@@ -9,14 +9,14 @@ to log onboarding; Dynatrace Managed cluster management ~2 years ago).
 <!-- PROGRESS:START -->
 ## Progress
 
-**Overall** — **30 / 324** tasks complete (**9%**)
+**Overall** — **30 / 335** tasks complete (**9%**)
 
 🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥
 
 | Phase | Timeline | Tasks | Progress |
 | --- | --- | --- | --- |
 | 1 — Kubernetes Revision & Re-Fluency | Weeks 1–5 | 30 / 30 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100% |
-| 2 — Kubernetes Depth & Application Delivery | Weeks 6–14 | 0 / 44 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
+| 2 — Kubernetes Depth & Application Delivery | Weeks 6–14 | 0 / 55 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | 3 — GitOps & CI/CD Depth | Weeks 15–22 | 0 / 36 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | 4 — Infrastructure as Code | Weeks 23–32 | 0 / 49 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
 | 5 — Observability Platform Ownership | Weeks 33–44 | 0 / 51 | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 0% |
@@ -52,7 +52,7 @@ demonstrable, hands-on capability and portfolio evidence.
 | Ansible | Used before; needs revision + tests | **High — revise** |
 | Terraform | Basic–intermediate only | **High — level up** |
 | AWS EKS / GCP | AWS SAA-level; EKS light | Medium |
-| Service mesh (Istio) / Gateways | None | Medium |
+| Service mesh (Istio / Consul / Cilium) / Gateways | None | Medium |
 | Platform Engineering (as owner/leader) | Practitioner, not owner | **High** |
 | Team leadership / platform-as-product | Some mentoring | **High** |
 | OpenShift / RHACM (multi-cluster) | No hands-on; target = advanced cluster management | **High** |
@@ -69,7 +69,8 @@ demonstrable, hands-on capability and portfolio evidence.
 - **Exit test:** complete a timed CKA-style lab set cold, without notes
 
 ### Phase 2 — Kubernetes Depth & Application Delivery (Weeks 6–14)
-- Kubernetes Networking Deep Dive (CNI, Services, Ingress, NetworkPolicy)
+- Kubernetes Networking Deep Dive (CNI, Services, Ingress, NetworkPolicy) + Cilium eBPF
+- Service mesh: Istio, Consul and Cilium Service Mesh (mTLS, L7 traffic, observability)
 - Helm for Beginners + Kustomize (packaging/config at scale)
 - Kubernetes Operators (extend the platform)
 - Kubernetes Autoscaling; troubleshooting for developers
