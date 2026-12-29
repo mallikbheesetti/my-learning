@@ -42,6 +42,6 @@ _Auto-generated from the linked week pages. Updated by [`scripts/update_progress
 ---
 
 ## Exit Criteria (do not advance until met)
-- [ ] Can bootstrap a cluster and deploy a full app (Deployment+Service+Ingress+Config) from memory in <30 min
+- [x] Can bootstrap a cluster and deploy a full app (Deployment+Service+Ingress+Config) from memory in <30 min
 - [x] Timed CKA-style mock completed cold with pass-equivalent score
 - [x] Bootstrap project committed and re-runnable from scratch
