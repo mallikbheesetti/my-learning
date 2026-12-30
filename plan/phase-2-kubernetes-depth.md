@@ -12,7 +12,39 @@ service mesh labs for Istio, Consul and Cilium Service Mesh.
 *Helm for Beginners*, *Kustomize*, *Kubernetes Operators*, *Kubernetes Autoscaling*,
 *Kubernetes Troubleshooting for Application Developers*.
 
-**Pluralsight:** [Pluralsight · Kubernetes Networking, Services, and Ingress](https://www.pluralsight.com/courses/configuring-managing-kubernetes-networking-services-ingress) · [Pluralsight · Packaging Applications with Helm](https://www.pluralsight.com/courses/kubernetes-packaging-applications-helm) · [Pluralsight · Getting Started with Kustomize](https://www.pluralsight.com/courses/kustomize-getting-started) · [Pluralsight · Developing Kubernetes Operators](https://www.pluralsight.com/courses/developing-kubernetes-operators-from-the-ground-up) · [Pluralsight · Horizontal Pod Autoscaling](https://www.pluralsight.com/courses/kubernetes-horizontal-pod-autoscaling) · [Pluralsight · Hands-On Kubernetes Troubleshooting](https://www.pluralsight.com/courses/hands-on-kubernetes-troubleshooting)
+## Courses Covered
+
+### KodeKloud (11)
+- [Kubernetes Networking Deep Dive (CNI, Services, Ingress)](https://kodekloud.com/courses/kubernetes-networking)
+- [Cilium Certified Associate (CCA)](https://kodekloud.com/courses/cilium-certified-associate-cca)
+- [Kubernetes Troubleshooting for Application Developers](https://kodekloud.com/courses/kubernetes-troubleshooting-for-application-developers)
+- [OpenShift 4](https://kodekloud.com/courses/openshift-4)
+- [Istio Certified Associate (ICA)](https://kodekloud.com/courses/istio-certified-associate)
+- [Istio Service Mesh](https://kodekloud.com/courses/istio-service-mesh)
+- [HashiCorp Certified: Consul Associate](https://kodekloud.com/courses/hashicorp-certified-consul-associate-certification)
+- [Helm for Beginners](https://kodekloud.com/courses/helm-for-beginners)
+- [Kustomize](https://kodekloud.com/courses/kustomize)
+- [Kubernetes Operators](https://kodekloud.com/courses/kubernetes-operators)
+- [Kubernetes Autoscaling (HPA/VPA/CPA/KEDA)](https://kodekloud.com/courses/kubernetes-autoscaling)
+
+### Pluralsight (15)
+- [CKA: Network Policies and Traffic Management](https://www.pluralsight.com/courses/cka-kubernetes-network-policies-traffic-management)
+- [Managing Ingress Traffic Patterns for Kubernetes Services](https://www.pluralsight.com/courses/managing-ingress-traffic-patterns-kubernetes-services)
+- [Configuring and Managing Kubernetes Networking, Services, and Ingress](https://www.pluralsight.com/courses/configuring-managing-kubernetes-networking-services-ingress)
+- [Monitoring Key Systems with Prometheus Exporters](https://www.pluralsight.com/courses/monitoring-key-systems-prometheus-exporters)
+- [Hands-On Kubernetes Troubleshooting](https://www.pluralsight.com/courses/hands-on-kubernetes-troubleshooting)
+- [Implementing Networking in OpenShift](https://www.pluralsight.com/courses/openshift-implementing-networking)
+- [Packaging Applications with Helm for Kubernetes](https://www.pluralsight.com/courses/kubernetes-packaging-applications-helm)
+- [OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment)
+- [Supply Chain Security for CKS](https://www.pluralsight.com/courses/supply-chain-security-cks-cert)
+- [Getting Started with Kustomize](https://www.pluralsight.com/courses/kustomize-getting-started)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Developing Kubernetes Operators from the Ground Up](https://www.pluralsight.com/courses/developing-kubernetes-operators-from-the-ground-up)
+- [Getting Started with Kubernetes](https://www.pluralsight.com/courses/kubernetes-getting-started-2023)
+- [Horizontal Pod Autoscaling in Kubernetes](https://www.pluralsight.com/courses/kubernetes-horizontal-pod-autoscaling)
+- [Managing Kubernetes Controllers and Deployments](https://www.pluralsight.com/courses/managing-kubernetes-controllers-deployments)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

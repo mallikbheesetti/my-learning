@@ -8,7 +8,26 @@ it's continuous and partly non-technical.
 - `projects/platform-reference/` — "platform-in-a-box" reference architecture.
 - `docs/platform-charter.md` — vision, operating model, team topology, roadmap format.
 
-**Pluralsight:** [Pluralsight · Platform Engineering: The Big Picture](https://www.pluralsight.com/courses/platform-engineering-big-picture) · [Pluralsight · Site Reliability Engineering (SRE): The Big Picture](https://www.pluralsight.com/courses/site-reliability-engineering-big-picture) · [Pluralsight · Measuring Reliability: SLIs, SLOs, and SLAs](https://www.pluralsight.com/courses/measuring-reliability-slis-slos-slas) · [Pluralsight · High-Stakes Incident Response and Retrospectives](https://www.pluralsight.com/courses/high-stakes-incident-response-retro) · [Pluralsight · Cloud Costs Management and Controls](https://www.pluralsight.com/courses/cloud-costs-management-controls) · [Pluralsight · Leveraging Data & DORA Metrics](https://www.pluralsight.com/courses/leveraging-data-dora-metrics-transform-software-delivery-process)
+**Resources:** Team Topologies (book), SRE Workbook/Book (Google), CNCF Platforms White Paper, Backstage docs, Crossplane docs.
+
+## Courses Covered
+
+### KodeKloud (0)
+- _No KodeKloud course links mapped in this phase's module/week pages._
+
+### Pluralsight (10)
+- [Getting Started with Argo CD](https://www.pluralsight.com/courses/argo-cd-getting-started)
+- [Exploring Partnering with Tech Leads](https://www.pluralsight.com/courses/exploring-partnering-tech-leads)
+- [Platform Engineering: The Big Picture](https://www.pluralsight.com/courses/platform-engineering-big-picture)
+- [Leveraging Data & DORA Metrics to Transform Software Delivery](https://www.pluralsight.com/courses/leveraging-data-dora-metrics-transform-software-delivery-process)
+- [Terraform - Getting Started](https://www.pluralsight.com/courses/terraform-getting-started-2023)
+- [Measuring Reliability: SLIs, SLOs, and SLAs](https://www.pluralsight.com/courses/measuring-reliability-slis-slos-slas)
+- [High-Stakes Incident Response and Retrospectives](https://www.pluralsight.com/courses/high-stakes-incident-response-retro)
+- [CKA: Managing Cluster Lifecycle and Upgrades](https://www.pluralsight.com/courses/cka-kubernetes-managing-cluster-lifecycle-upgrades)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Cloud Costs Management and Controls](https://www.pluralsight.com/courses/cloud-costs-management-controls)
+
+> Course lists are derived from the linked module/week pages for this phase.
 
 ---
 

@@ -8,7 +8,32 @@ before going deep. Treat this as a *refresh*, not first-time learning.
 **Resources:** KodeKloud *Kubernetes for the Absolute Beginners*, CKA course labs,
 `kubectl` docs, Killer Coda / killercoda playgrounds.
 
-**Pluralsight:** [Pluralsight · Getting Started with Kubernetes](https://www.pluralsight.com/courses/kubernetes-getting-started-2023) · [Pluralsight · CKA: Kubernetes Foundations](https://www.pluralsight.com/courses/cka-kubernetes-foundations) · [Pluralsight · Welcome to Kubectl for Kubernetes](https://www.pluralsight.com/courses/kubernetes-welcome-to-kubectl)
+## Courses Covered
+
+### KodeKloud (4)
+- [Kubernetes for the Absolute Beginners – Hands-on Tutorial](https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners-hands-on-tutorial)
+- [Certified Kubernetes Administrator (CKA)](https://kodekloud.com/courses/certified-kubernetes-administrator-cka)
+- [Kubernetes Networking Deep Dive (CNI, Services, Ingress)](https://kodekloud.com/courses/kubernetes-networking)
+- [Kubernetes Troubleshooting for Application Developers](https://kodekloud.com/courses/kubernetes-troubleshooting-for-application-developers)
+
+### Pluralsight (15)
+- [Packaging Applications with Helm for Kubernetes](https://www.pluralsight.com/courses/kubernetes-packaging-applications-helm)
+- [Kubernetes Installation and Configuration Fundamentals](https://www.pluralsight.com/courses/kubernetes-installation-configuration-fundamentals)
+- [CKA: Network Policies and Traffic Management](https://www.pluralsight.com/courses/cka-kubernetes-network-policies-traffic-management)
+- [Welcome to Kubectl for Kubernetes](https://www.pluralsight.com/courses/kubernetes-welcome-to-kubectl)
+- [Getting Started with Kubernetes](https://www.pluralsight.com/courses/kubernetes-getting-started-2023)
+- [Managing Kubernetes Controllers and Deployments](https://www.pluralsight.com/courses/managing-kubernetes-controllers-deployments)
+- [Deploying Stateful Applications in Kubernetes](https://www.pluralsight.com/courses/kubernetes-deploying-stateful-applications)
+- [Configuring and Managing Kubernetes Storage and Scheduling](https://www.pluralsight.com/courses/configuring-managing-kubernetes-storage-scheduling)
+- [Managing Ingress Traffic Patterns for Kubernetes Services](https://www.pluralsight.com/courses/managing-ingress-traffic-patterns-kubernetes-services)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Configuring and Managing Kubernetes Networking, Services, and Ingress](https://www.pluralsight.com/courses/configuring-managing-kubernetes-networking-services-ingress)
+- [Hands-On Kubernetes Troubleshooting](https://www.pluralsight.com/courses/hands-on-kubernetes-troubleshooting)
+- [CKA: Securing Access with RBAC and Admission Controls](https://www.pluralsight.com/courses/cka-securing-access-with-rbac-and-admission-controls)
+- [CKA: Managing Cluster Lifecycle and Upgrades](https://www.pluralsight.com/courses/cka-kubernetes-managing-cluster-lifecycle-upgrades)
+- [CKA: Kubernetes Foundations](https://www.pluralsight.com/courses/cka-kubernetes-foundations)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

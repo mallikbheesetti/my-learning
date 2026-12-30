@@ -10,7 +10,29 @@ used before and needs revision + tests to prove retention.
 **Resources:** KodeKloud *Terraform Basics*, *Terraform On Azure*, *Ansible Basics*,
 *Ansible Advanced*, HashiCorp learning path; Terraform & Molecule docs.
 
-**Pluralsight:** [Pluralsight · Terraform - Getting Started](https://www.pluralsight.com/courses/terraform-getting-started-2023) · [Pluralsight · Terraform: Modules](https://www.pluralsight.com/courses/terraform-modules) · [Pluralsight · Terraform Deep Dive](https://www.pluralsight.com/courses/terraform-deep-dive-2023) · [Pluralsight · Getting Started with Ansible](https://www.pluralsight.com/courses/getting-started-ansible) · [Pluralsight · Ansible Playbooks, Variables, and Handlers](https://www.pluralsight.com/courses/ansible-playbooks-variables-handlers) · [Pluralsight · Getting Started with HashiCorp Vault](https://www.pluralsight.com/courses/getting-started-hashicorp-vault)
+## Courses Covered
+
+### KodeKloud (3)
+- [Terraform Basics Training Course](https://kodekloud.com/courses/terraform-basics-training-course)
+- [AWS EKS](https://kodekloud.com/courses/aws-eks)
+- [Ansible for the Absolute Beginners](https://kodekloud.com/courses/ansible-for-the-absolute-beginners-course)
+
+### Pluralsight (13)
+- [Terraform - Getting Started](https://www.pluralsight.com/courses/terraform-getting-started-2023)
+- [Advanced Implementation and State Operations](https://www.pluralsight.com/courses/advanced-implementation-and-state-operations)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Terraform: Modules](https://www.pluralsight.com/courses/terraform-modules)
+- [Terraform Deep Dive](https://www.pluralsight.com/courses/terraform-deep-dive-2023)
+- [DevOps Foundations: CI/CD](https://www.pluralsight.com/courses/devops-foundations-continuous-integration-continuous-delivery)
+- [Terraform: Automation and GitOps](https://www.pluralsight.com/courses/terraform-automation-gitops)
+- [CKA: Securing Access with RBAC and Admission Controls](https://www.pluralsight.com/courses/cka-securing-access-with-rbac-and-admission-controls)
+- [Welcome to Kubectl for Kubernetes](https://www.pluralsight.com/courses/kubernetes-welcome-to-kubectl)
+- [OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment)
+- [Testing and Debugging Ansible Automation](https://www.pluralsight.com/courses/ansible-testing-debugging-automation)
+- [Ansible Collections, Reusability, and Best Practices](https://www.pluralsight.com/courses/ansible-collections-reusability-best-practices)
+- [Getting Started with Ansible](https://www.pluralsight.com/courses/getting-started-ansible)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

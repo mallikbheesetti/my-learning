@@ -10,7 +10,27 @@ apps to the cluster (app-of-apps), with a CI pipeline that builds an image.
 CI/CD learning path, GitHub Actions docs, Argo Rollouts docs,
 Spinnaker docs (deepen only if used at work).
 
-**Pluralsight:** [Pluralsight · GitOps: The Big Picture](https://www.pluralsight.com/courses/gitops-the-big-picture) · [Pluralsight · Getting Started with Argo CD](https://www.pluralsight.com/courses/argo-cd-getting-started) · [Pluralsight · Authoring and Maintaining GitHub Actions Workflows](https://www.pluralsight.com/courses/github-actions-authoring-maintaining-workflows) · [Pluralsight · Jenkins Pipelines](https://www.pluralsight.com/courses/jenkins-pipelines) · [Pluralsight · Implementing GitOps for Kubernetes Applications](https://www.pluralsight.com/courses/implementing-gitops-kubernetes-apps)
+## Courses Covered
+
+### KodeKloud (3)
+- [GIT for Beginners](https://kodekloud.com/courses/git-for-beginners)
+- [GitHub Administration Certification](https://kodekloud.com/courses/github-administration-certification)
+- [Jenkins for Beginners](https://kodekloud.com/courses/jenkins-for-beginners)
+
+### Pluralsight (11)
+- [Advanced Git](https://www.pluralsight.com/courses/advanced-git)
+- [Authoring and Maintaining GitHub Actions Workflows](https://www.pluralsight.com/courses/github-actions-authoring-maintaining-workflows)
+- [CKA: Securing Access with RBAC and Admission Controls](https://www.pluralsight.com/courses/cka-securing-access-with-rbac-and-admission-controls)
+- [OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment)
+- [GitOps: The Big Picture](https://www.pluralsight.com/courses/gitops-the-big-picture)
+- [Getting Started with Argo CD](https://www.pluralsight.com/courses/argo-cd-getting-started)
+- [Implementing GitOps for Kubernetes Applications](https://www.pluralsight.com/courses/implementing-gitops-kubernetes-apps)
+- [Using GitOps to Automate Kubernetes Deployments with Flux 2](https://www.pluralsight.com/courses/gitops-kubernetes-flux-2-automate-deployments-using)
+- [Securing an OpenShift Cluster](https://www.pluralsight.com/courses/openshift-cluster-securing)
+- [Jenkins Pipelines](https://www.pluralsight.com/courses/jenkins-pipelines)
+- [Automating Kubernetes Deployments Using a GitOps Workflow](https://www.pluralsight.com/courses/automating-kubernetes-deployments-gitops-workflow)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

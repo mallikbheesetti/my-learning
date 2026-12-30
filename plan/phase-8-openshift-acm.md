@@ -6,7 +6,24 @@
 
 **Resources:** KodeKloud *OpenShift 4*; Red Hat *DO280* (OCP Admin II), *DO380* (OCP Admin III: Scaling Deployments), *DO432* (Multicluster Management with RHACM); OpenShift and RHACM documentation. Optional checkpoint: *EX432* (OpenShift Advanced Cluster Management).
 
-**Pluralsight:** [Pluralsight · OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment) · [Pluralsight · Implementing Networking in OpenShift](https://www.pluralsight.com/courses/openshift-implementing-networking) · [Pluralsight · Securing an OpenShift Cluster](https://www.pluralsight.com/courses/openshift-cluster-securing) · [Pluralsight · Red Hat OpenShift Administration (EX280)](https://www.pluralsight.com/courses/rhcs-openshift-administration-managing-openshift-platform-cert)
+## Courses Covered
+
+### KodeKloud (1)
+- [OpenShift 4](https://kodekloud.com/courses/openshift-4)
+
+### Pluralsight (10)
+- [OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment)
+- [Securing an OpenShift Cluster](https://www.pluralsight.com/courses/openshift-cluster-securing)
+- [Implementing Networking in OpenShift](https://www.pluralsight.com/courses/openshift-implementing-networking)
+- [Configuring and Managing Kubernetes Storage and Scheduling](https://www.pluralsight.com/courses/configuring-managing-kubernetes-storage-scheduling)
+- [Implementing GitOps for Kubernetes Applications](https://www.pluralsight.com/courses/implementing-gitops-kubernetes-apps)
+- [Managing Apps on Kubernetes with Istio](https://www.pluralsight.com/courses/istio-managing-apps-kubernetes)
+- [GitOps: The Big Picture](https://www.pluralsight.com/courses/gitops-the-big-picture)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Monitoring Key Systems with Prometheus Exporters](https://www.pluralsight.com/courses/monitoring-key-systems-prometheus-exporters)
+- [Cloud Costs Management and Controls](https://www.pluralsight.com/courses/cloud-costs-management-controls)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

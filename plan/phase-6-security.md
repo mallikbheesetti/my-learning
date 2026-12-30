@@ -9,7 +9,25 @@ policies, RBAC, Pod Security, network policies, and Vault-backed secrets.
 **Resources:** KodeKloud *Certified Kubernetes Security Specialist (CKS)*,
 *KCSA*, *Kyverno*, HashiCorp Vault; CIS Benchmark, NSA/CISA K8s hardening guide.
 
-**Pluralsight:** [Pluralsight · Kubernetes System Hardening](https://www.pluralsight.com/courses/kubernetes-system-hardening) · [Pluralsight · Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2) · [Pluralsight · Container Infrastructure Analysis with Trivy](https://www.pluralsight.com/courses/container-infrastructure-analysis-trivy) · [Pluralsight · Supply Chain Security for CKS](https://www.pluralsight.com/courses/supply-chain-security-cks-cert) · [Pluralsight · Monitoring, Logging and Runtime Security for CKS](https://www.pluralsight.com/courses/monitoring-logging-runtime-security-cks-cert)
+## Courses Covered
+
+### KodeKloud (3)
+- [Certified Kubernetes Security Specialist (CKS)](https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks)
+- [OpenShift 4](https://kodekloud.com/courses/openshift-4)
+- [Learn By Doing: Kubernetes Policies with Kyverno](https://kodekloud.com/courses/learn-by-doing-kubernetes-policies-with-kyverno)
+
+### Pluralsight (9)
+- [CKA: Securing Access with RBAC and Admission Controls](https://www.pluralsight.com/courses/cka-securing-access-with-rbac-and-admission-controls)
+- [Kubernetes System Hardening](https://www.pluralsight.com/courses/kubernetes-system-hardening)
+- [Configuring and Managing Kubernetes Security](https://www.pluralsight.com/courses/configuring-managing-kubernetes-security-2)
+- [Securing an OpenShift Cluster](https://www.pluralsight.com/courses/openshift-cluster-securing)
+- [Configuring and Managing Kubernetes Networking, Services, and Ingress](https://www.pluralsight.com/courses/configuring-managing-kubernetes-networking-services-ingress)
+- [Managing Apps on Kubernetes with Istio](https://www.pluralsight.com/courses/istio-managing-apps-kubernetes)
+- [Container Infrastructure Analysis with Trivy](https://www.pluralsight.com/courses/container-infrastructure-analysis-trivy)
+- [Monitoring, Logging and Runtime Security for CKS](https://www.pluralsight.com/courses/monitoring-logging-runtime-security-cks-cert)
+- [Getting Started with HashiCorp Vault](https://www.pluralsight.com/courses/getting-started-hashicorp-vault)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 

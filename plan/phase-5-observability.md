@@ -11,7 +11,33 @@ golden path.
 **Resources:** KodeKloud *Prometheus Certified Associate (PCA)*, *Grafana Loki*,
 *Grafana & Prometheus*, *EFK Stack*, plus Splunk and Dynatrace Managed docs.
 
-**Pluralsight:** [Pluralsight · Getting Started with Prometheus](https://www.pluralsight.com/courses/getting-started-prometheus) · [Pluralsight · Building Dashboards from Prometheus Data in Grafana](https://www.pluralsight.com/courses/prometheus-grafana-building-dashboards-data) · [Pluralsight · Observability with OpenTelemetry and Grafana](https://www.pluralsight.com/courses/opentelemetry-grafana-observability) · [Pluralsight · Centralized Logging with the Elastic Stack](https://www.pluralsight.com/courses/centralized-logging-elastic-stack) · [Pluralsight · Installing and Configuring Splunk](https://www.pluralsight.com/courses/installing-configuring-splunk) · [Pluralsight · Dynatrace Fundamentals](https://www.pluralsight.com/courses/dynatrace-fundamentals) · [Pluralsight · Implementing the Kubernetes Observability Stack](https://www.pluralsight.com/courses/implementing-k8s-observability-stack)
+## Courses Covered
+
+### KodeKloud (4)
+- [Prometheus Certified Associate (PCA)](https://kodekloud.com/courses/prometheus-certified-associate-pca)
+- [Grafana & Prometheus for Metrics-Driven Observability](https://kodekloud.com/courses/grafana-prometheus-for-metrics-driven-observability)
+- [Grafana Loki](https://kodekloud.com/courses/grafana-loki)
+- [EFK Stack: Enterprise-Grade Logging and Monitoring](https://kodekloud.com/courses/efk-stack-enterprise-grade-logging-and-monitoring)
+
+### Pluralsight (16)
+- [Full-stack Observability](https://www.pluralsight.com/courses/full-stack-observability)
+- [Getting Started with Prometheus](https://www.pluralsight.com/courses/getting-started-prometheus)
+- [Monitoring Key Systems with Prometheus Exporters](https://www.pluralsight.com/courses/monitoring-key-systems-prometheus-exporters)
+- [OpenShift Fundamentals and Workload Deployment](https://www.pluralsight.com/courses/openshift-fundamentals-workload-deployment)
+- [Alerting on Issues with Prometheus Alertmanager](https://www.pluralsight.com/courses/alerting-issues-prometheus-alertmanager)
+- [Grafana Concepts and Basic Configuration](https://www.pluralsight.com/courses/grafana-concepts-basic-config)
+- [Measuring Reliability: SLIs, SLOs, and SLAs](https://www.pluralsight.com/courses/measuring-reliability-slis-slos-slas)
+- [Observability with OpenTelemetry and Grafana](https://www.pluralsight.com/courses/opentelemetry-grafana-observability)
+- [Implementing the Kubernetes Observability Stack](https://www.pluralsight.com/courses/implementing-k8s-observability-stack)
+- [Managing Advanced Kubernetes Logging and Tracing](https://www.pluralsight.com/courses/managing-advanced-kubernetes-logging-tracing)
+- [Centralized Logging with the Elastic Stack: Getting Started](https://www.pluralsight.com/courses/centralized-logging-elastic-stack)
+- [Splunk 9: Configuring and Administering Indexer Clusters](https://www.pluralsight.com/courses/splunk-9-configuring-administering-splunk-indexer-clusters)
+- [Managing Kubernetes Controllers and Deployments](https://www.pluralsight.com/courses/managing-kubernetes-controllers-deployments)
+- [Platform Engineering: The Big Picture](https://www.pluralsight.com/courses/platform-engineering-big-picture)
+- [Dynatrace Fundamentals](https://www.pluralsight.com/courses/dynatrace-fundamentals)
+- [CKA: Managing Cluster Lifecycle and Upgrades](https://www.pluralsight.com/courses/cka-kubernetes-managing-cluster-lifecycle-upgrades)
+
+> Course lists are derived from the linked week pages for this phase.
 
 ---
 
